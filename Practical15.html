@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+
+    /* ---- Pseudo-classes ---- */
+    a:link    { color: blue; }
+    a:visited { color: purple; }
+    a:hover   { color: red; text-decoration: none; }
+    a:active  { color: orange; }
+
+    button { padding: 10px 20px; background: #b71c1c; color: #fff; border: 0; }
+    button:hover { background: #7f0000; }
+
+    input:focus { background-color: #e3f2fd; outline: 2px solid #1976d2; }
+    input:required { border: 2px solid #e53935; }
+
+    ul li:first-child { font-weight: bold; }
+    ul li:last-child  { color: green; }
+    table tr:nth-child(even) { background: #f2f2f2; }
+    table td, table th { padding: 8px 15px; }
+
+    /* ---- Pseudo-elements ---- */
+    p::first-letter { font-size: 2.2em; color: #b71c1c; font-weight: bold; }
+    p::first-line   { font-variant: small-caps; }
+    ::selection     { background: yellow; color: black; }
+
+    h2::before { content: "★ "; color: gold; }
+    h2::after  { content: " ★"; color: gold; }
+
+    .required-label::after { content: " *"; color: red; }
+    .link-list a[href^="http"]::after { content: " ↗"; font-size: 0.8em; }
+    blockquote::before { content: "\201C"; font-size: 2em; color: #888; }
+  </style>
+</head>
+<body>
+  <h2>Pseudo Elements Demo</h2>
+  <p>This paragraph shows the first-letter and first-line pseudo-elements. Select any text to see the selection style.</p>
+
+  <p><a href="#">Hover over this link</a></p>
+  <button>Hover Button</button>
+  <p><input type="text" placeholder="Click to focus" required></p>
+  <p><label class="required-label">Name</label></p>
+
+  <ul class="link-list">
+    <li>First item (bold)</li>
+    <li>Second item</li>
+    <li><a href="https://www.chitkara.edu.in">Chitkara University</a></li>
+  </ul>
+
+  <table>
+    <tr><th>Subject</th><th>Marks</th></tr>
+    <tr><td>Web Tech</td><td>90</td></tr>
+    <tr><td>C Programming</td><td>85</td></tr>
+    <tr><td>Maths</td><td>88</td></tr>
+  </table>
+
+  <blockquote>Education is the most powerful weapon.</blockquote>
+</body>
+</html>

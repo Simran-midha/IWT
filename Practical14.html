@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; font-size: 1rem; }
+    header { background: #b71c1c; color: #fff; padding: 2vh 5vw; text-align: center; }
+    .container { width: 90%; margin: 20px auto; display: flex; flex-wrap: wrap; gap: 20px; }
+    .main { flex: 3 1 60%; }
+    .side { flex: 1 1 25%; background: #f5f5f5; padding: 15px; }
+    .news { background: #fff; border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; }
+    .news h2 { font-size: 1.4rem; margin-top: 0; }
+    footer { background: #333; color: #fff; text-align: center; padding: 15px; }
+
+    /* Tablet: 768px - 1023px */
+    @media (max-width: 1023px) {
+      .main, .side { flex: 1 1 100%; }
+      header h1 { font-size: 1.6rem; }
+    }
+    /* Mobile: up to 767px */
+    @media (max-width: 767px) {
+      body { font-size: 0.9rem; }
+      .container { width: 96%; }
+      header h1 { font-size: 1.3rem; }
+      .news h2 { font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Campus Daily News</h1></header>
+  <div class="container">
+    <div class="main">
+      <div class="news"><h2>Annual Fest Begins Next Week</h2><p>Students are preparing for cultural events, hackathons and sports.</p></div>
+      <div class="news"><h2>New Computer Lab Inaugurated</h2><p>The CSE department now has a modern lab with 100 systems.</p></div>
+      <div class="news"><h2>Placement Drive Announced</h2><p>Top companies will visit the campus in January.</p></div>
+    </div>
+    <aside class="side"><h3>Trending</h3><p>Exam schedule released.</p><p>Workshop on Web Technologies.</p></aside>
+  </div>
+  <footer>&copy; 2026 Campus Daily</footer>
+</body>
+</html>

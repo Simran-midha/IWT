@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Transforms, Transitions and Animations</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #eceff1; text-align: center; }
+    h1 { color: #b71c1c; }
+
+    /* Transform + Transition on image */
+    .pic {
+      width: 200px; border-radius: 10px;
+      transition: transform 0.5s ease;
+    }
+    .pic:hover { transform: scale(1.2) rotate(5deg); }
+
+    /* Transition on button */
+    .btn {
+      padding: 12px 28px; background: #b71c1c; color: #fff; border: 0;
+      border-radius: 6px; cursor: pointer;
+      transition: background 0.4s, transform 0.3s, box-shadow 0.3s;
+    }
+    .btn:hover {
+      background: #1565c0; transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0,0,0,.3);
+    }
+
+    /* Card with hover transform */
+    .card {
+      display: inline-block; width: 220px; padding: 20px; margin: 20px;
+      background: #fff; border-radius: 10px;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+    .card:hover { transform: translateY(-10px) skewX(-3deg); box-shadow: 0 10px 20px rgba(0,0,0,.25); }
+
+    /* Keyframe animations */
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-40px); }
+    }
+    @keyframes colorchange {
+      0%   { background: red; }
+      33%  { background: green; }
+      66%  { background: blue; }
+      100% { background: red; }
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    .ball { width: 60px; height: 60px; border-radius: 50%; background: orange;
+            margin: 20px auto; animation: bounce 1.2s infinite ease-in-out; }
+    .box  { width: 80px; height: 80px; margin: 20px auto;
+            animation: colorchange 4s infinite, spin 3s linear infinite; }
+  </style>
+</head>
+<body>
+  <h1>CSS Animations Demo</h1>
+  <img class="pic" src="campus.jpg" alt="Campus">
+  <p><button class="btn">Hover Me</button></p>
+  <div class="card"><h3>Card 1</h3><p>Hover to lift me.</p></div>
+  <div class="card"><h3>Card 2</h3><p>Hover to lift me.</p></div>
+  <div class="ball"></div>
+  <div class="box"></div>
+</body>
+</html>

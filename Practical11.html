@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - Selectors</title>
+  <style>
+    /* Universal and inherited properties */
+    body { font-family: Arial, sans-serif; color: #333; }
+
+    /* Element selector */
+    h1 { color: darkred; }
+    p { font-size: 16px; }
+
+    /* Class selector */
+    .highlight { background-color: yellow; }
+
+    /* ID selector */
+    #name { font-weight: bold; color: navy; }
+
+    /* Attribute selector */
+    a[target="_blank"] { color: green; }
+    input[type="text"] { border: 2px solid teal; padding: 4px; }
+
+    /* Combined / descendant / child selectors */
+    div.card p { color: purple; }
+    ul > li { list-style-type: square; }
+    h1, h2 { text-align: center; }
+
+    /* Specificity demo: element < class < ID < inline */
+    p { color: gray; }
+    .info { color: orange; }
+    #special { color: red; }
+  </style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <h2>Chitkara University</h2>
+
+  <div class="card">
+    <p id="name">Name: Simran Midha</p>
+    <p class="highlight">Roll No: 2610991065</p>
+    <p>Course: B.E. (CSE)</p>
+  </div>
+
+  <ul>
+    <li>HTML5</li>
+    <li>CSS3</li>
+  </ul>
+
+  <p class="info" id="special">ID wins over class and element (red).</p>
+  <p class="info">Class wins over element (orange).</p>
+  <p>Plain paragraph (gray).</p>
+  <p style="color: blue;">Inline style wins over everything (blue).</p>
+
+  <p>Visit: <a href="https://www.chitkara.edu.in" target="_blank">University</a></p>
+  <input type="text" placeholder="Search">
+</body>
+</html>
